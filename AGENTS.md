@@ -47,6 +47,5 @@ Never commit real credentials, tokens, or private endpoints. In examples, prefer
 
 ## Agent skills
 
-Before using the engineering skills, read the shared repository configuration in
-`docs/agents/issue-tracker.md`, `docs/agents/triage-labels.md`, and
-`docs/agents/domain.md`.
+Use `docs/agents/issue-tracker.md` for issue work, `docs/agents/triage-labels.md`
+for triage and `docs/agents/domain.md` for terminology changes.
